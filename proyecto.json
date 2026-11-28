@@ -43,7 +43,7 @@
       "bloqueada_por": [],
       "nota_bloqueo": null,
       "evidencia": { "rama": "luis/contrato-api", "pr": null },
-      "ultimo_reporte": "2026-11-27"
+      "ultimo_reporte": "2026-11-28"
     },
     {
       "id": "t-api-pagos",
@@ -56,7 +56,7 @@
       "bloqueada_por": [],
       "nota_bloqueo": null,
       "evidencia": { "rama": "luis/api-pagos", "pr": null },
-      "ultimo_reporte": "2026-11-27"
+      "ultimo_reporte": "2026-11-28"
     },
     {
       "id": "t-pantalla-pagos",
@@ -121,7 +121,7 @@
       "bloqueada_por": [],
       "nota_bloqueo": null,
       "evidencia": { "rama": "luis/qa-entrega", "pr": null },
-      "ultimo_reporte": "2026-11-27"
+      "ultimo_reporte": "2026-11-28"
     }
   ]
 }
